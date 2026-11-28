@@ -12,7 +12,6 @@ class LeaderboardActivity : AppCompatActivity() {
         binding = ActivityLeaderboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Read the saved scores and show the top 5
         val topScores = ScoreStorage.getScores(this).take(5)
 
         binding.tvLeaderboardScore.text = if (topScores.isEmpty()) {
