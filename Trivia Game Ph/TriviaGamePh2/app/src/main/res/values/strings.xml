@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Trivia Game PH</string>
+    <string name="final_score_format">%1$s scored %2$d points</string>
+    <string name="lives_display">Lives: %1$d</string>
+    <string name="score_display">Score: %1$d</string>
+    <string name="level_display">Level: %1$d</string>
+    <string name="last_chance_format">LAST CHANCE!\n%1$s</string>
+    <string name="time_left_format">Time: %1$ds</string>
+    <string name="score">Score: 0</string>
+    <string name="lives">Lives: 3</string>
+    <string name="level">Level: 1</string>
+    <string name="option1">Option 1</string>
+    <string name="option2">Option 2</string>
+    <string name="option3">Option 3</string>
+    <string name="timer">Time left: 30</string>
+
+</resources>
