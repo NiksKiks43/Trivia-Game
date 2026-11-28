@@ -12,7 +12,14 @@ class LeaderboardActivity : AppCompatActivity() {
         binding = ActivityLeaderboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        val score = intent.getIntExtra("score", 0)
-        binding.tvLeaderboardScore.text = "Top Score: $score"
+        // Read the saved scores and show the top 5
+        val topScores = ScoreStorage.getScores(this).take(5)
+
+        binding.tvLeaderboardScore.text = if (topScores.isEmpty()) {
+            "No scores yet. Play a game!"
+        } else {
+            topScores.mapIndexed { i, (name, score) -> "${i + 1}. $name - $score" }
+                .joinToString("\n")
+        }
     }
 }
