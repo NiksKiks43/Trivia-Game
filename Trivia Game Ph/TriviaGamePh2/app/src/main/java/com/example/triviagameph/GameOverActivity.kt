@@ -16,15 +16,19 @@ class GameOverActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         val score = intent.getIntExtra("score", 0)
+        val username = intent.getStringExtra("username") ?: "Player"
 
-        // Set "Game Over!" in red
+      
+        if (savedInstanceState == null) {
+            ScoreStorage.saveScore(this, username, score)
+        }
+
+        
         binding.tvGameOver.setTextColor(ContextCompat.getColor(this, android.R.color.holo_red_dark))
         binding.tvGameOver.text = "Game Over!"
 
-        // Display final score
         binding.tvFinalScore.text = "Your Score: $score"
 
-        // Try Again button returns to main menu
         binding.btnTryAgain.setOnClickListener {
             val intent = Intent(this, MainActivity::class.java)
             intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)
