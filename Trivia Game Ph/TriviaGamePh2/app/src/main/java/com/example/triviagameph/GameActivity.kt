@@ -161,6 +161,7 @@ class GameActivity : AppCompatActivity() {
     private fun gameOver() {
         val intent = Intent(this, GameOverActivity::class.java)
         intent.putExtra("score", score)
+        intent.putExtra("username", this@GameActivity.intent.getStringExtra("username"))
         startActivity(intent)
         finish()
     }
