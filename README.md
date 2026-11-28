@@ -19,3 +19,7 @@ Install Android Studio.
 Clone or download this repository.
 In Android Studio, choose Open and select the Trivia Game Ph/TriviaGamePh2 folder.
 Wait for Gradle to finish syncing, then press Run to start it on an emulator or an Android phone.
+
+Author
+
+Angela Nicole O. Martinez, BSIT, Mapúa Malayan Colleges Laguna
